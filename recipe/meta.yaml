@@ -1,5 +1,5 @@
 {% set name = "optimum" %}
-{% set version = "2.3.0" %}
+{% set version = "2.3.1" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/optimum-{{ version }}.tar.gz
-  sha256: aa96ad535a5cec68d12c6372574125452284632fe13699633a61e8bbfb09c4df
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/optimum-{{ version }}.tar.gz
+  sha256: 6bc1fed5574ac26e5bb89c6fcddf66826a46350fd2d82a318e888069383e8a8a
 
 build:
   number: 0
